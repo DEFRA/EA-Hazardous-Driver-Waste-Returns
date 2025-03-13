@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "WyliKd55y4XmSLegjzKPAMkNV6ojVFlVOruDBaL7mGM2+yS0vv4svsSQB8hClFA7SQ62P7mG1DDTx+XyHJ8xlg==",
+  "dgSpecHash": "M/QTjsgP20o5ISNJs7tTM1MDQpoDS9GPwFqLPKjVYbYy0M0dJHr1qdlf58gnDAPkyibcETV8E3Ftr5yI+drl+A==",
   "success": false,
-  "projectFilePath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\Hazardous Driver Waste Returns\\.local\\",
+  "projectFilePath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\EA-Hazardous-Driver-Waste-Returns\\Hazardous Driver Waste Returns\\.local\\",
   "expectedPackageFiles": [
     "C:\\Users\\kl000096\\.nuget\\packages\\automapper\\9.0.0\\automapper.9.0.0.nupkg.sha512",
     "C:\\Users\\kl000096\\.nuget\\packages\\avalonedit\\6.1.3.50\\avalonedit.6.1.3.50.nupkg.sha512",
@@ -320,7 +320,7 @@
       "code": "NU1608",
       "level": "Warning",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\Hazardous Driver Waste Returns\\.local",
+      "filePath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\EA-Hazardous-Driver-Waste-Returns\\Hazardous Driver Waste Returns\\.local",
       "message": "Detected package version outside of dependency constraint: DRACOE.Logging.64 1.0.9 requires UiPath.System.Activities (= 23.10.6) but version UiPath.System.Activities 24.10.4 was resolved.",
       "libraryId": "UiPath.System.Activities",
       "targetGraphs": [
@@ -331,7 +331,7 @@
     {
       "code": "NU1107",
       "level": "Error",
-      "filePath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\Hazardous Driver Waste Returns\\.local",
+      "filePath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\EA-Hazardous-Driver-Waste-Returns\\Hazardous Driver Waste Returns\\.local",
       "message": "Version conflict detected for Microsoft.CodeAnalysis.Common. Install/reference Microsoft.CodeAnalysis.Common 4.5.0-2.22527.10 directly to project Hazardous Driver Waste Returns to resolve this issue. \r\n Hazardous Driver Waste Returns -> UiPath.System.Activities 24.10.4 -> Microsoft.CodeAnalysis.Common (>= 4.5.0-2.22527.10) \r\n Hazardous Driver Waste Returns -> DRACOE.PopUps.64 1.0.8 -> UiPath.Form.Activities 2.0.7 -> Microsoft.CodeAnalysis.CSharp.Scripting 3.8.0 -> Microsoft.CodeAnalysis.Common (= 3.8.0).",
       "libraryId": "Microsoft.CodeAnalysis.Common",
       "targetGraphs": [

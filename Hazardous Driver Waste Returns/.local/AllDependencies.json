@@ -25736,9 +25736,9 @@
     "restore": {
       "projectUniqueName": "Hazardous Driver Waste Returns",
       "projectName": "Hazardous Driver Waste Returns",
-      "projectPath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\Hazardous Driver Waste Returns\\.local",
+      "projectPath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\EA-Hazardous-Driver-Waste-Returns\\Hazardous Driver Waste Returns\\.local",
       "packagesPath": "C:\\Users\\kl000096\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\Hazardous Driver Waste Returns\\.local"
+      "outputPath": "C:\\Users\\kl000096\\OneDrive - Defra\\UiPath Working Folder\\EA-Hazardous-Driver-Waste-Returns\\Hazardous Driver Waste Returns\\.local"
     },
     "frameworks": {
       "net6.0-windows7.0": {
